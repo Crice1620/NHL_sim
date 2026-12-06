@@ -1,3 +1,3 @@
 # NHL Edge Stats
 
-Auto-generated: 2026-12-06 09:12 UTC
+Auto-generated: 2026-12-06 17:01 UTC
