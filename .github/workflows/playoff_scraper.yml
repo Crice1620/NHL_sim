@@ -1,8 +1,6 @@
 name: Scrape Playoff Results
 
-on:
-  schedule:
-    - cron: '0 12 1 9 *'   # September 1st at noon UTC each year
+on:   # September 1st at noon UTC each year
   workflow_dispatch:        # also lets you trigger manually anytime
 
 jobs:
