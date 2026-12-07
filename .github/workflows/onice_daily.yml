@@ -4,11 +4,6 @@ permissions:
   contents: write   # required so the default GITHUB_TOKEN can push commits
 
 on:
-  schedule:
-    # Runs once daily. Only checks the last 4 days for newly-completed games
-    # (see find_recent_games in onice_stats.R). Use the separate
-    # "On-Ice Stats (Backfill)" workflow for filling in history.
-    - cron: '0 10 * * *'   # 10am UTC daily
   workflow_dispatch: {}     # lets you trigger it manually from the Actions tab
 
 jobs:
