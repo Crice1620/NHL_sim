@@ -6,7 +6,7 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,12,CAR,High Slot,28,146,0.1918
 2027,2,12,CAR,L Circle,14,131,0.1069
 2027,2,12,CAR,L Corner,0,3,NA
-2027,2,12,CAR,L Net Side,5,27,0.1852
+2027,2,12,CAR,L Net Side,5,28,0.1786
 2027,2,12,CAR,L Point,3,106,0.0283
 2027,2,12,CAR,Low Slot,64,329,0.1945
 2027,2,12,CAR,Offensive Neutral Zone,3,34,0.0882
@@ -16,23 +16,23 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,12,CAR,R Corner,1,4,0.25
 2027,2,12,CAR,R Net Side,1,36,0.0278
 2027,2,12,CAR,R Point,2,66,0.0303
-2027,2,22,EDM,Behind the Net,1,15,0.0667
-2027,2,22,EDM,Beyond Red Line,4,38,0.1053
-2027,2,22,EDM,Center Point,5,79,0.0633
-2027,2,22,EDM,Crease,14,37,0.3784
-2027,2,22,EDM,High Slot,12,90,0.1333
-2027,2,22,EDM,L Circle,11,92,0.1196
+2027,2,22,EDM,Behind the Net,1,16,0.0625
+2027,2,22,EDM,Beyond Red Line,5,39,0.1282
+2027,2,22,EDM,Center Point,5,80,0.0625
+2027,2,22,EDM,Crease,14,39,0.359
+2027,2,22,EDM,High Slot,12,92,0.1304
+2027,2,22,EDM,L Circle,12,94,0.1277
 2027,2,22,EDM,L Corner,0,4,NA
 2027,2,22,EDM,L Net Side,4,21,0.1905
-2027,2,22,EDM,L Point,2,75,0.0267
-2027,2,22,EDM,Low Slot,58,240,0.2417
-2027,2,22,EDM,Offensive Neutral Zone,5,28,0.1786
-2027,2,22,EDM,Outside L,3,54,0.0556
+2027,2,22,EDM,L Point,3,79,0.038
+2027,2,22,EDM,Low Slot,59,246,0.2398
+2027,2,22,EDM,Offensive Neutral Zone,5,29,0.1724
+2027,2,22,EDM,Outside L,3,56,0.0536
 2027,2,22,EDM,Outside R,2,45,0.0444
-2027,2,22,EDM,R Circle,18,100,0.18
+2027,2,22,EDM,R Circle,18,101,0.1782
 2027,2,22,EDM,R Corner,0,1,NA
-2027,2,22,EDM,R Net Side,4,27,0.1481
-2027,2,22,EDM,R Point,2,96,0.0208
+2027,2,22,EDM,R Net Side,4,30,0.1333
+2027,2,22,EDM,R Point,2,98,0.0204
 2027,2,30,MIN,Behind the Net,0,9,NA
 2027,2,30,MIN,Beyond Red Line,3,31,0.0968
 2027,2,30,MIN,Center Point,4,92,0.0435
@@ -79,11 +79,28 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,9,OTT,Low Slot,51,249,0.2048
 2027,2,9,OTT,Offensive Neutral Zone,0,20,NA
 2027,2,9,OTT,Outside L,2,47,0.0426
-2027,2,9,OTT,Outside R,1,60,0.0167
+2027,2,9,OTT,Outside R,1,61,0.0164
 2027,2,9,OTT,R Circle,8,102,0.0784
 2027,2,9,OTT,R Corner,0,1,NA
 2027,2,9,OTT,R Net Side,0,20,NA
 2027,2,9,OTT,R Point,0,50,NA
+2027,2,13,FLA,Behind the Net,1,13,0.0769
+2027,2,13,FLA,Beyond Red Line,2,30,0.0667
+2027,2,13,FLA,Center Point,6,89,0.0674
+2027,2,13,FLA,Crease,12,38,0.3158
+2027,2,13,FLA,High Slot,18,105,0.1714
+2027,2,13,FLA,L Circle,21,133,0.1579
+2027,2,13,FLA,L Corner,0,4,NA
+2027,2,13,FLA,L Net Side,3,27,0.1111
+2027,2,13,FLA,L Point,3,69,0.0435
+2027,2,13,FLA,Low Slot,53,325,0.1631
+2027,2,13,FLA,Offensive Neutral Zone,1,30,0.0333
+2027,2,13,FLA,Outside L,4,79,0.0506
+2027,2,13,FLA,Outside R,1,63,0.0159
+2027,2,13,FLA,R Circle,6,92,0.0652
+2027,2,13,FLA,R Corner,0,2,NA
+2027,2,13,FLA,R Net Side,1,32,0.0313
+2027,2,13,FLA,R Point,1,64,0.0156
 2027,2,54,VGK,Behind the Net,0,12,NA
 2027,2,54,VGK,Beyond Red Line,1,36,0.0278
 2027,2,54,VGK,Center Point,5,104,0.0481
@@ -118,23 +135,6 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,21,COL,R Corner,0,0,NA
 2027,2,21,COL,R Net Side,3,20,0.15
 2027,2,21,COL,R Point,2,104,0.0192
-2027,2,13,FLA,Behind the Net,1,13,0.0769
-2027,2,13,FLA,Beyond Red Line,2,29,0.069
-2027,2,13,FLA,Center Point,6,86,0.0698
-2027,2,13,FLA,Crease,12,38,0.3158
-2027,2,13,FLA,High Slot,17,100,0.17
-2027,2,13,FLA,L Circle,21,131,0.1603
-2027,2,13,FLA,L Corner,0,3,NA
-2027,2,13,FLA,L Net Side,3,26,0.1154
-2027,2,13,FLA,L Point,3,67,0.0448
-2027,2,13,FLA,Low Slot,51,313,0.1629
-2027,2,13,FLA,Offensive Neutral Zone,1,29,0.0345
-2027,2,13,FLA,Outside L,4,77,0.0519
-2027,2,13,FLA,Outside R,1,62,0.0161
-2027,2,13,FLA,R Circle,6,88,0.0682
-2027,2,13,FLA,R Corner,0,2,NA
-2027,2,13,FLA,R Net Side,1,32,0.0313
-2027,2,13,FLA,R Point,1,62,0.0161
 2027,2,18,NSH,Behind the Net,2,11,0.1818
 2027,2,18,NSH,Beyond Red Line,2,30,0.0667
 2027,2,18,NSH,Center Point,1,89,0.0112
@@ -174,7 +174,7 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,25,DAL,Center Point,3,75,0.04
 2027,2,25,DAL,Crease,16,45,0.3556
 2027,2,25,DAL,High Slot,13,97,0.134
-2027,2,25,DAL,L Circle,6,93,0.0645
+2027,2,25,DAL,L Circle,6,94,0.0638
 2027,2,25,DAL,L Corner,0,1,NA
 2027,2,25,DAL,L Net Side,5,26,0.1923
 2027,2,25,DAL,L Point,3,58,0.0517
@@ -220,6 +220,23 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,14,TBL,R Corner,0,0,NA
 2027,2,14,TBL,R Net Side,1,21,0.0476
 2027,2,14,TBL,R Point,1,83,0.012
+2027,2,7,BUF,Behind the Net,0,10,NA
+2027,2,7,BUF,Beyond Red Line,2,29,0.069
+2027,2,7,BUF,Center Point,9,85,0.1059
+2027,2,7,BUF,Crease,16,53,0.3019
+2027,2,7,BUF,High Slot,23,102,0.2255
+2027,2,7,BUF,L Circle,12,118,0.1017
+2027,2,7,BUF,L Corner,0,2,NA
+2027,2,7,BUF,L Net Side,3,32,0.0938
+2027,2,7,BUF,L Point,2,52,0.0385
+2027,2,7,BUF,Low Slot,44,263,0.1673
+2027,2,7,BUF,Offensive Neutral Zone,2,18,0.1111
+2027,2,7,BUF,Outside L,1,53,0.0189
+2027,2,7,BUF,Outside R,2,55,0.0364
+2027,2,7,BUF,R Circle,13,115,0.113
+2027,2,7,BUF,R Corner,0,2,NA
+2027,2,7,BUF,R Net Side,2,31,0.0645
+2027,2,7,BUF,R Point,0,71,NA
 2027,2,19,STL,Behind the Net,0,11,NA
 2027,2,19,STL,Beyond Red Line,5,26,0.1923
 2027,2,19,STL,Center Point,4,65,0.0615
@@ -237,40 +254,6 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,19,STL,R Corner,0,2,NA
 2027,2,19,STL,R Net Side,0,17,NA
 2027,2,19,STL,R Point,4,68,0.0588
-2027,2,7,BUF,Behind the Net,0,10,NA
-2027,2,7,BUF,Beyond Red Line,2,28,0.0714
-2027,2,7,BUF,Center Point,9,84,0.1071
-2027,2,7,BUF,Crease,16,50,0.32
-2027,2,7,BUF,High Slot,22,100,0.22
-2027,2,7,BUF,L Circle,12,116,0.1034
-2027,2,7,BUF,L Corner,0,2,NA
-2027,2,7,BUF,L Net Side,3,31,0.0968
-2027,2,7,BUF,L Point,2,48,0.0417
-2027,2,7,BUF,Low Slot,43,256,0.168
-2027,2,7,BUF,Offensive Neutral Zone,2,15,0.1333
-2027,2,7,BUF,Outside L,1,51,0.0196
-2027,2,7,BUF,Outside R,2,53,0.0377
-2027,2,7,BUF,R Circle,12,112,0.1071
-2027,2,7,BUF,R Corner,0,2,NA
-2027,2,7,BUF,R Net Side,2,31,0.0645
-2027,2,7,BUF,R Point,0,68,NA
-2027,2,2,NYI,Behind the Net,1,13,0.0769
-2027,2,2,NYI,Beyond Red Line,2,39,0.0513
-2027,2,2,NYI,Center Point,2,99,0.0202
-2027,2,2,NYI,Crease,13,29,0.4483
-2027,2,2,NYI,High Slot,25,118,0.2119
-2027,2,2,NYI,L Circle,8,84,0.0952
-2027,2,2,NYI,L Corner,0,0,NA
-2027,2,2,NYI,L Net Side,3,23,0.1304
-2027,2,2,NYI,L Point,1,78,0.0128
-2027,2,2,NYI,Low Slot,46,263,0.1749
-2027,2,2,NYI,Offensive Neutral Zone,2,10,0.2
-2027,2,2,NYI,Outside L,2,52,0.0385
-2027,2,2,NYI,Outside R,1,52,0.0192
-2027,2,2,NYI,R Circle,6,110,0.0545
-2027,2,2,NYI,R Corner,0,0,NA
-2027,2,2,NYI,R Net Side,0,18,NA
-2027,2,2,NYI,R Point,0,68,NA
 2027,2,3,NYR,Behind the Net,1,5,0.2
 2027,2,3,NYR,Beyond Red Line,1,27,0.037
 2027,2,3,NYR,Center Point,8,74,0.1081
@@ -288,6 +271,23 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,3,NYR,R Corner,0,2,NA
 2027,2,3,NYR,R Net Side,1,21,0.0476
 2027,2,3,NYR,R Point,4,67,0.0597
+2027,2,2,NYI,Behind the Net,1,13,0.0769
+2027,2,2,NYI,Beyond Red Line,2,40,0.05
+2027,2,2,NYI,Center Point,2,101,0.0198
+2027,2,2,NYI,Crease,13,30,0.4333
+2027,2,2,NYI,High Slot,25,121,0.2066
+2027,2,2,NYI,L Circle,8,86,0.093
+2027,2,2,NYI,L Corner,0,0,NA
+2027,2,2,NYI,L Net Side,3,24,0.125
+2027,2,2,NYI,L Point,1,81,0.0123
+2027,2,2,NYI,Low Slot,48,269,0.1784
+2027,2,2,NYI,Offensive Neutral Zone,2,10,0.2
+2027,2,2,NYI,Outside L,2,52,0.0385
+2027,2,2,NYI,Outside R,1,52,0.0192
+2027,2,2,NYI,R Circle,6,111,0.0541
+2027,2,2,NYI,R Corner,0,0,NA
+2027,2,2,NYI,R Net Side,0,18,NA
+2027,2,2,NYI,R Point,0,68,NA
 2027,2,52,WPG,Behind the Net,1,7,0.1429
 2027,2,52,WPG,Beyond Red Line,1,39,0.0256
 2027,2,52,WPG,Center Point,3,80,0.0375
@@ -322,40 +322,40 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,28,SJS,R Corner,0,3,NA
 2027,2,28,SJS,R Net Side,0,29,NA
 2027,2,28,SJS,R Point,4,87,0.046
-2027,2,6,BOS,Behind the Net,0,17,NA
-2027,2,6,BOS,Beyond Red Line,5,39,0.1282
-2027,2,6,BOS,Center Point,5,78,0.0641
-2027,2,6,BOS,Crease,12,31,0.3871
-2027,2,6,BOS,High Slot,17,109,0.156
-2027,2,6,BOS,L Circle,18,108,0.1667
-2027,2,6,BOS,L Corner,1,2,0.5
-2027,2,6,BOS,L Net Side,1,24,0.0417
-2027,2,6,BOS,L Point,1,51,0.0196
-2027,2,6,BOS,Low Slot,55,266,0.2068
-2027,2,6,BOS,Offensive Neutral Zone,0,17,NA
-2027,2,6,BOS,Outside L,1,51,0.0196
-2027,2,6,BOS,Outside R,2,59,0.0339
-2027,2,6,BOS,R Circle,11,93,0.1183
-2027,2,6,BOS,R Corner,0,1,NA
-2027,2,6,BOS,R Net Side,1,23,0.0435
-2027,2,6,BOS,R Point,1,68,0.0147
 2027,2,15,WSH,Behind the Net,0,6,NA
-2027,2,15,WSH,Beyond Red Line,2,31,0.0645
+2027,2,15,WSH,Beyond Red Line,2,32,0.0625
 2027,2,15,WSH,Center Point,5,78,0.0641
-2027,2,15,WSH,Crease,8,31,0.2581
-2027,2,15,WSH,High Slot,20,123,0.1626
-2027,2,15,WSH,L Circle,12,128,0.0938
+2027,2,15,WSH,Crease,8,33,0.2424
+2027,2,15,WSH,High Slot,21,130,0.1615
+2027,2,15,WSH,L Circle,12,130,0.0923
 2027,2,15,WSH,L Corner,0,0,NA
 2027,2,15,WSH,L Net Side,2,25,0.08
-2027,2,15,WSH,L Point,2,61,0.0328
-2027,2,15,WSH,Low Slot,47,241,0.195
-2027,2,15,WSH,Offensive Neutral Zone,1,30,0.0333
-2027,2,15,WSH,Outside L,3,49,0.0612
-2027,2,15,WSH,Outside R,7,50,0.14
-2027,2,15,WSH,R Circle,16,107,0.1495
+2027,2,15,WSH,L Point,2,62,0.0323
+2027,2,15,WSH,Low Slot,50,253,0.1976
+2027,2,15,WSH,Offensive Neutral Zone,1,32,0.0313
+2027,2,15,WSH,Outside L,3,52,0.0577
+2027,2,15,WSH,Outside R,7,52,0.1346
+2027,2,15,WSH,R Circle,16,111,0.1441
 2027,2,15,WSH,R Corner,0,1,NA
-2027,2,15,WSH,R Net Side,4,33,0.1212
-2027,2,15,WSH,R Point,2,53,0.0377
+2027,2,15,WSH,R Net Side,4,34,0.1176
+2027,2,15,WSH,R Point,2,55,0.0364
+2027,2,6,BOS,Behind the Net,0,17,NA
+2027,2,6,BOS,Beyond Red Line,5,40,0.125
+2027,2,6,BOS,Center Point,5,79,0.0633
+2027,2,6,BOS,Crease,12,32,0.375
+2027,2,6,BOS,High Slot,17,111,0.1532
+2027,2,6,BOS,L Circle,18,110,0.1636
+2027,2,6,BOS,L Corner,1,2,0.5
+2027,2,6,BOS,L Net Side,1,25,0.04
+2027,2,6,BOS,L Point,1,55,0.0182
+2027,2,6,BOS,Low Slot,56,273,0.2051
+2027,2,6,BOS,Offensive Neutral Zone,0,18,NA
+2027,2,6,BOS,Outside L,1,54,0.0185
+2027,2,6,BOS,Outside R,2,60,0.0333
+2027,2,6,BOS,R Circle,11,95,0.1158
+2027,2,6,BOS,R Corner,0,1,NA
+2027,2,6,BOS,R Net Side,1,24,0.0417
+2027,2,6,BOS,R Point,1,69,0.0145
 2027,2,24,ANA,Behind the Net,0,6,NA
 2027,2,24,ANA,Beyond Red Line,1,19,0.0526
 2027,2,24,ANA,Center Point,2,74,0.027
@@ -382,7 +382,7 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,29,CBJ,L Corner,0,0,NA
 2027,2,29,CBJ,L Net Side,2,23,0.087
 2027,2,29,CBJ,L Point,0,79,NA
-2027,2,29,CBJ,Low Slot,45,255,0.1765
+2027,2,29,CBJ,Low Slot,45,254,0.1772
 2027,2,29,CBJ,Offensive Neutral Zone,2,22,0.0909
 2027,2,29,CBJ,Outside L,3,82,0.0366
 2027,2,29,CBJ,Outside R,1,52,0.0192
@@ -390,40 +390,40 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,29,CBJ,R Corner,0,1,NA
 2027,2,29,CBJ,R Net Side,2,27,0.0741
 2027,2,29,CBJ,R Point,0,65,NA
-2027,2,55,SEA,Behind the Net,0,7,NA
-2027,2,55,SEA,Beyond Red Line,2,31,0.0645
-2027,2,55,SEA,Center Point,2,67,0.0299
-2027,2,55,SEA,Crease,10,28,0.3571
-2027,2,55,SEA,High Slot,18,81,0.2222
-2027,2,55,SEA,L Circle,14,103,0.1359
-2027,2,55,SEA,L Corner,0,1,NA
-2027,2,55,SEA,L Net Side,0,18,NA
-2027,2,55,SEA,L Point,2,56,0.0357
-2027,2,55,SEA,Low Slot,49,210,0.2333
-2027,2,55,SEA,Offensive Neutral Zone,1,24,0.0417
-2027,2,55,SEA,Outside L,2,51,0.0392
-2027,2,55,SEA,Outside R,3,52,0.0577
-2027,2,55,SEA,R Circle,10,107,0.0935
-2027,2,55,SEA,R Corner,0,1,NA
-2027,2,55,SEA,R Net Side,6,25,0.24
-2027,2,55,SEA,R Point,4,64,0.0625
 2027,2,26,LAK,Behind the Net,1,8,0.125
 2027,2,26,LAK,Beyond Red Line,2,39,0.0513
-2027,2,26,LAK,Center Point,4,75,0.0533
+2027,2,26,LAK,Center Point,5,79,0.0633
 2027,2,26,LAK,Crease,3,28,0.1071
-2027,2,26,LAK,High Slot,9,89,0.1011
-2027,2,26,LAK,L Circle,15,97,0.1546
+2027,2,26,LAK,High Slot,9,90,0.1
+2027,2,26,LAK,L Circle,16,101,0.1584
 2027,2,26,LAK,L Corner,0,1,NA
-2027,2,26,LAK,L Net Side,3,18,0.1667
-2027,2,26,LAK,L Point,3,76,0.0395
-2027,2,26,LAK,Low Slot,52,272,0.1912
-2027,2,26,LAK,Offensive Neutral Zone,2,30,0.0667
+2027,2,26,LAK,L Net Side,3,20,0.15
+2027,2,26,LAK,L Point,3,77,0.039
+2027,2,26,LAK,Low Slot,53,277,0.1913
+2027,2,26,LAK,Offensive Neutral Zone,2,31,0.0645
 2027,2,26,LAK,Outside L,3,49,0.0612
-2027,2,26,LAK,Outside R,3,54,0.0556
-2027,2,26,LAK,R Circle,10,112,0.0893
+2027,2,26,LAK,Outside R,3,55,0.0545
+2027,2,26,LAK,R Circle,10,113,0.0885
 2027,2,26,LAK,R Corner,0,0,NA
-2027,2,26,LAK,R Net Side,4,27,0.1481
+2027,2,26,LAK,R Net Side,4,29,0.1379
 2027,2,26,LAK,R Point,1,71,0.0141
+2027,2,55,SEA,Behind the Net,0,8,NA
+2027,2,55,SEA,Beyond Red Line,2,32,0.0625
+2027,2,55,SEA,Center Point,2,69,0.029
+2027,2,55,SEA,Crease,10,29,0.3448
+2027,2,55,SEA,High Slot,18,84,0.2143
+2027,2,55,SEA,L Circle,14,106,0.1321
+2027,2,55,SEA,L Corner,0,1,NA
+2027,2,55,SEA,L Net Side,0,19,NA
+2027,2,55,SEA,L Point,2,56,0.0357
+2027,2,55,SEA,Low Slot,50,217,0.2304
+2027,2,55,SEA,Offensive Neutral Zone,1,24,0.0417
+2027,2,55,SEA,Outside L,2,52,0.0385
+2027,2,55,SEA,Outside R,3,56,0.0536
+2027,2,55,SEA,R Circle,10,111,0.0901
+2027,2,55,SEA,R Corner,0,1,NA
+2027,2,55,SEA,R Net Side,6,25,0.24
+2027,2,55,SEA,R Point,4,65,0.0615
 2027,2,4,PHI,Behind the Net,1,13,0.0769
 2027,2,4,PHI,Beyond Red Line,1,20,0.05
 2027,2,4,PHI,Center Point,1,83,0.012
@@ -492,23 +492,23 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,5,PIT,R Corner,0,1,NA
 2027,2,5,PIT,R Net Side,2,19,0.1053
 2027,2,5,PIT,R Point,0,72,NA
-2027,2,10,TOR,Behind the Net,0,8,NA
+2027,2,10,TOR,Behind the Net,0,9,NA
 2027,2,10,TOR,Beyond Red Line,2,37,0.0541
 2027,2,10,TOR,Center Point,3,90,0.0333
-2027,2,10,TOR,Crease,6,32,0.1875
-2027,2,10,TOR,High Slot,16,125,0.128
-2027,2,10,TOR,L Circle,10,108,0.0926
+2027,2,10,TOR,Crease,6,34,0.1765
+2027,2,10,TOR,High Slot,16,126,0.127
+2027,2,10,TOR,L Circle,10,111,0.0901
 2027,2,10,TOR,L Corner,1,2,0.5
-2027,2,10,TOR,L Net Side,2,15,0.1333
-2027,2,10,TOR,L Point,2,60,0.0333
-2027,2,10,TOR,Low Slot,55,285,0.193
-2027,2,10,TOR,Offensive Neutral Zone,2,22,0.0909
-2027,2,10,TOR,Outside L,2,50,0.04
-2027,2,10,TOR,Outside R,3,59,0.0508
-2027,2,10,TOR,R Circle,6,101,0.0594
+2027,2,10,TOR,L Net Side,2,17,0.1176
+2027,2,10,TOR,L Point,2,62,0.0323
+2027,2,10,TOR,Low Slot,57,293,0.1945
+2027,2,10,TOR,Offensive Neutral Zone,2,25,0.08
+2027,2,10,TOR,Outside L,2,52,0.0385
+2027,2,10,TOR,Outside R,3,61,0.0492
+2027,2,10,TOR,R Circle,6,104,0.0577
 2027,2,10,TOR,R Corner,0,1,NA
-2027,2,10,TOR,R Net Side,3,33,0.0909
-2027,2,10,TOR,R Point,2,74,0.027
+2027,2,10,TOR,R Net Side,3,34,0.0882
+2027,2,10,TOR,R Point,2,75,0.0267
 2027,2,16,CHI,Behind the Net,0,6,NA
 2027,2,16,CHI,Beyond Red Line,1,31,0.0323
 2027,2,16,CHI,Center Point,3,59,0.0508
@@ -528,18 +528,18 @@ season,game_type,team_id,team_abbrev,zone,goals,sog,sh_pct
 2027,2,16,CHI,R Point,1,43,0.0233
 2027,2,23,VAN,Behind the Net,1,11,0.0909
 2027,2,23,VAN,Beyond Red Line,1,31,0.0323
-2027,2,23,VAN,Center Point,4,96,0.0417
-2027,2,23,VAN,Crease,8,35,0.2286
-2027,2,23,VAN,High Slot,15,78,0.1923
-2027,2,23,VAN,L Circle,6,98,0.0612
+2027,2,23,VAN,Center Point,4,98,0.0408
+2027,2,23,VAN,Crease,9,36,0.25
+2027,2,23,VAN,High Slot,15,80,0.1875
+2027,2,23,VAN,L Circle,7,100,0.07
 2027,2,23,VAN,L Corner,0,2,NA
 2027,2,23,VAN,L Net Side,2,13,0.1538
-2027,2,23,VAN,L Point,3,62,0.0484
-2027,2,23,VAN,Low Slot,43,228,0.1886
+2027,2,23,VAN,L Point,3,66,0.0455
+2027,2,23,VAN,Low Slot,44,231,0.1905
 2027,2,23,VAN,Offensive Neutral Zone,0,20,NA
-2027,2,23,VAN,Outside L,2,54,0.037
+2027,2,23,VAN,Outside L,2,57,0.0351
 2027,2,23,VAN,Outside R,2,31,0.0645
 2027,2,23,VAN,R Circle,12,89,0.1348
 2027,2,23,VAN,R Corner,0,2,NA
 2027,2,23,VAN,R Net Side,3,20,0.15
-2027,2,23,VAN,R Point,2,69,0.029
+2027,2,23,VAN,R Point,2,73,0.0274
